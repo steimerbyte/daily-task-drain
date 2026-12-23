@@ -4,7 +4,7 @@
   "description": "Obsidian plugin that drains completed tasks from the whole vault into today's daily note.",
   "main": "main.js",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "steimerbyte",
   "scripts": {
     "dev": "node esbuild.config.mjs",
